@@ -14,7 +14,7 @@
   Want know more about me, follow the resume link bellow:
 </h4>
 <p align="left">
-🔗 <a href="https://github.com/loverde-co/resume">https://github.com/loverde-co/resume</a>
+🔗 <a href="https://git.loverde.com.br/daniel-loverde/resume">https://git.loverde.com.br/daniel-loverde/resume</a>
 </p>
 <h5 align="left">
   📌  Living in <b>Aguaí</b>, <b>São Paulo</b>, <b>Brazil</b>  
