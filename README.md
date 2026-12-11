@@ -1,15 +1,5 @@
 ![oie_transparent (3)](https://github.com/loverde-co/loverde-co/blob/master/github_profile.jpg)
 
-
-<center>
-<table>
-  <tr>
-      <td><img width="400px" align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=loverde-co&hide=html&layout=compact" /></td>
-      <td><img width="495px" align="left" src="https://github-readme-stats.vercel.app/api?username=loverde-co&theme=default" /></td>
-  </tr>   
-</table>
-</center>
-
 <h4 align="left">
   Want know more about me, follow the resume link bellow:
 </h4>
